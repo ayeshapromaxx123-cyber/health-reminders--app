@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+<div class="app-container">
+    <header>
+      <h1>💊 Daily Meds & Routine</h1>
+      <p id="live-clock" class="clock">00:00:00</p>
+    </header>
+
+    <!-- Reminder Alert Banner -->
+    <div id="reminder-banner" class="banner hidden">
+      <span id="reminder-text">Time for your routine!</span>
+      <button id="dismiss-btn">Got it</button>
+    </div>
+
+    <!-- Add New Item Form -->
+    <form id="routine-form" class="add-form">
+      <input type="text" id="item-name" placeholder="Medication or routine (e.g., Vitamin D)" required>
+      <input type="text" id="item-dose" placeholder="Dosage / Notes (e.g., 1 pill with water)">
+      <input type="time" id="item-time" required>
+      <button type="submit">+ Add Reminder</button>
+    </form>
+
+    <!-- Progress Bar -->
+    <div class="progress-section">
+      <span id="progress-text">0 of 0 completed today</span>
+      <button id="reset-day-btn" class="secondary-btn">Reset for New Day</button>
+    </div>
+
+    <!-- Routine List -->
+    <ul id="routine-list" class="routine-list"></ul>
+  </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
